@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Portfolio</title>
+    <link rel="stylesheet" href="Responsive-portfolio.css">
+</head>
+<body>
+    <!-- HEADER: Logo left, Nav links right -->
+    <header class="header">
+        
+        <div class="header-info">
+            <h1>Sowmya Rani Upparapilli</h1>
+            <p>React Developer | UI Engineer | AEM Specialist</p>
+        </div> 
+        <div class="menu-toggle">☰</div>
+        <nav class="navbar">
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- ABOUT: Photo on left, text on right (side by side) -->
+        <section id="about" class="about">
+            <figure class="about-photo">
+                <img src="../Day1/images/sowmya-profile.jpg" alt="Photo of Sowmya Rani Upparapilli">
+                <figcaption class="photo-overlay">Sowmya Rani</figcaption>
+            </figure>
+            <div class="about-text">
+                <h2>About Me</h2>
+                <p>Hello! I'm Sowmya, a passionate web developer with a love for creating intuitive and dynamic user experiences. I enjoy working on both front-end and back-end projects. In my free time, I like to create AI agents, explore new technologies, and contribute to open-source projects.</p>
+            </div>
+           
+        </section>
+
+        <!-- SKILLS: 3 skill cards side by side -->
+        <section id="skills" class="skills">
+            <h2>Skills</h2>
+            <div class="skills-container">
+                <div class="skill-card">
+                    <h3>Frontend</h3>
+                    <ul>
+                        <li>HTML5, CSS3, Bootstrap</li>
+                        <li>Responsive Design</li>
+                        <li>Cross-browser Compatibility</li>
+                    </ul>
+                </div>
+                <div class="skill-card">
+                    <h3>JavaScript & React</h3>
+                    <ul>
+                        <li>JavaScript (ES6+)</li>
+                        <li>ReactJS, Hooks, Context API</li>
+                        <li>React Router</li>
+                    </ul>
+                </div>
+                <div class="skill-card">
+                    <h3>Tools & CMS</h3>
+                    <ul>
+                        <li>Adobe Experience Manager (AEM)</li>
+                        <li>Git, VS Code, Figma</li>
+                        <li>Azure ADO, ClickUp</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS: 2 project cards side by side -->
+        <section id="projects" class="projects">
+            <h2>Projects</h2>
+            <div class="projects-container">
+                <article class="project-card">
+                    <h3>Component-Based CMS (AEM)</h3>
+                    <p>Worked on enterprise content management using AEM, building reusable components and managing scalable web pages.</p>
+                    <ul>
+                        <li>Component-based architecture</li>
+                        <li>Page authoring workflows</li>
+                        <li>Responsive UI development</li>
+                    </ul>
+                </article>
+                <article class="project-card">
+                    <h3>CompareX – AI Document Comparison</h3>
+                    <p>Built a Flask-based tool to compare documents and detect differences in text, images, and links.</p>
+                    <ul>
+                        <li>Python, Flask</li>
+                        <li>AI-based comparison logic</li>
+                        <li>Automated report generation</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <!-- EXPERIENCE: Timeline style -->
+        <section id="experience" class="experience">
+            <h2>Experience</h2>
+            <div class="experience-container">
+                <article class="experience-card">
+                    <h3>React Developer & UI Engineer</h3>
+                    <p><strong>HCL Technologies</strong> | July 2021 – Present</p>
+                    <ul>
+                        <li>Developed high-performance React applications</li>
+                        <li>Built reusable UI components with Hooks & Context API</li>
+                        <li>Improved Lighthouse scores by 30+ points</li>
+                        <li>Integrated React components with AEM</li>
+                    </ul>
+                </article>
+                <article class="experience-card">
+                    <h3>Front-End Developer</h3>
+                    <p><strong>Graph Image Solutions</strong> | Oct 2020 – July 2021</p>
+                    <ul>
+                        <li>Built responsive websites using HTML, CSS, JS</li>
+                        <li>Developed and customized WordPress themes</li>
+                        <li>Improved SEO with structured data</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+    </main>
+    <div class="loader-wrapper">
+                <div class="loader"></div>
+            </div>
+    <!-- FOOTER: Items spread across -->
+    <footer id="contact" class="footer">
+        <div class="footer-content">
+            <p>&copy; 2026 Sowmya Upparapilli</p>
+            <div class="footer-links">
+                <a href="mailto:sowmya.upparapilli@outlook.com">Email</a>
+                <a href="https://www.linkedin.com/in/sowmyarani-upparapilli/">LinkedIn</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const toggle = document.querySelector('.menu-toggle');
+        const nav = document.querySelector('.navbar');
+
+        toggle.addEventListener('click', () => {
+        nav.classList.toggle('active');
+        });
+</script>
+
+</body>
+</html>
